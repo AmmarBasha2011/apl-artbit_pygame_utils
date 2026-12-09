@@ -1,20 +1,20 @@
 {
-  "name": "artbit_pygame_utils",
-  "package": "artbit-pygame-utils",
-  "version": "1.0.0",
-  "title": "مكتبة artbit_pygame_utils — مكتبة pygame_utils للغة APL للغة APL",
-  "description": "مكتبة pygame_utils للغة APL. كلمات عربية للغة APL تلف حزمة pygame_utils.",
-  "entry": "artbit_pygame_utils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "artbit-pygame-utils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "artbit_pygame_utils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-artbit_pygame_utils"
+ "name": "artbit_pygame_utils",
+ "package": "artbit-pygame-utils",
+ "version": "1.0.0",
+ "title": "مكتبة artbit_pygame_utils للغة APL",
+ "description": "مكتبة pygame_utils للغة APL. كلمات عربية للغة APL تلف حزمة pygame_utils.",
+ "entry": "artbit_pygame_utils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "artbit-pygame-utils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "artbit_pygame_utils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-artbit_pygame_utils"
 }
